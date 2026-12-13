@@ -1,0 +1,24 @@
+1. What are we going to build?
+    We'll make an LED turn ON for 1 second and OFF for 1 second continuously.
+How it works:
+    1. Arduino sends electrical output to the LED.
+    2. LED turns ON.
+    3. Arduino waits for 1 second.
+    4. LED turns OFF.
+    5. The process repeats continuously.
+
+2. Components required
+    Arduino Uno R3
+    LED
+    220Ω resistor
+    Breadboard(Optional), jumper wires and USB cable
+
+3. Circuit connections
+    We'll use Arduino digital pin 13.
+        Arduino                -          Component	Connection
+        Digital pin 13	       -           220Ω resistor
+        Resistor	           -         LED long leg (+)
+        LED short leg (−)	   -            GND
+
+    *Important: The LED's longer leg is the anode (+), and its shorter leg is the cathode (−). Never connect an LED directly without a current-limiting resistor.
+    
